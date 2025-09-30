@@ -1,0 +1,8 @@
+path: /media/o3re/Hueco Mundo/Projects/ALPR/data
+train: images
+val: images
+
+
+#classes
+names: 
+ 0: number_plate
